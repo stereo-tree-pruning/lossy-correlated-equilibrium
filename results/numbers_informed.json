@@ -1,0 +1,86 @@
+{
+ "min|0.01": {
+  "informed": 100.0,
+  "floor": 98.01,
+  "full": 100.0,
+  "covered": 100.0,
+  "lowest": 100.0
+ },
+ "min|0.05": {
+  "informed": 100.0,
+  "floor": 90.25,
+  "full": 100.0,
+  "covered": 100.0,
+  "lowest": 100.0
+ },
+ "min|0.1": {
+  "informed": 100.0,
+  "floor": 81.0,
+  "full": 100.0,
+  "covered": 99.5,
+  "lowest": 100.0
+ },
+ "min|0.2": {
+  "informed": 99.99,
+  "floor": 64.0,
+  "full": 99.56,
+  "covered": 78.97,
+  "lowest": 97.12
+ },
+ "min|0.3": {
+  "informed": 99.48,
+  "floor": 49.0,
+  "full": 87.65,
+  "covered": 33.97,
+  "lowest": 71.97
+ },
+ "min|0.5": {
+  "informed": 77.83,
+  "floor": 25.0,
+  "full": 29.33,
+  "covered": 0.0,
+  "lowest": 25.0
+ },
+ "sum|0.01": {
+  "informed": 100.0,
+  "floor": 98.01,
+  "full": 100.0,
+  "covered": 100.0,
+  "lowest": 100.0
+ },
+ "sum|0.05": {
+  "informed": 100.0,
+  "floor": 90.25,
+  "full": 100.0,
+  "covered": 100.0,
+  "lowest": 100.0
+ },
+ "sum|0.1": {
+  "informed": 100.0,
+  "floor": 81.0,
+  "full": 100.0,
+  "covered": 99.28,
+  "lowest": 100.0
+ },
+ "sum|0.2": {
+  "informed": 100.0,
+  "floor": 64.0,
+  "full": 100.0,
+  "covered": 82.3,
+  "lowest": 100.0
+ },
+ "sum|0.3": {
+  "informed": 99.86,
+  "floor": 49.0,
+  "full": 95.78,
+  "covered": 45.44,
+  "lowest": 75.16
+ },
+ "sum|0.5": {
+  "informed": 85.77,
+  "floor": 25.0,
+  "full": 58.76,
+  "covered": 0.0,
+  "lowest": 22.09
+ }
+}

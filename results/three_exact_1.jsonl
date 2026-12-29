@@ -1,0 +1,262 @@
+{"cls": "integer", "s": 0, "obj": "sum", "gap": true, "q": 0.1, "ce": 1.7916666666666667, "nash": 1.6666666666666665, "pure": 1.7796296296296297, "best": 1.7796296296296297, "ub": 1.7806296296296296, "nodes": 15, "d": [0.0, 0.0, 1.0], "t": 0.53}
+{"cls": "integer", "s": 0, "obj": "sum", "gap": true, "q": 0.3, "ce": 1.7916666666666667, "nash": 1.6666666666666665, "pure": 1.759523809523809, "best": 1.759523809523809, "ub": 1.760523809523809, "nodes": 71, "d": [0.0, 0.0, 1.0], "t": 2.56}
+{"cls": "integer", "s": 0, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5833333333333334, "nash": 0.0, "pure": 0.5833333333333335, "best": 0.5833333333333335, "ub": 0.5833333333333348, "nodes": 0, "d": [0.0, 0.0, 1.0], "t": 0.08}
+{"cls": "integer", "s": 0, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5833333333333334, "nash": 0.0, "pure": 0.5333333333333332, "best": 0.5333333333333332, "ub": 0.5343333333333332, "nodes": 1062, "d": [0.0, 0.0, 1.0], "t": 40.5}
+{"cls": "integer", "s": 1, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 1, "obj": "min", "gap": true, "q": 0.1, "ce": 0.4285714285714286, "nash": 0.3333333333333333, "pure": 0.3333333333333333, "best": 0.3333333333333333, "ub": 0.3343333333333333, "nodes": 1, "d": [1.0, 0.0, 1.0], "t": 0.09}
+{"cls": "integer", "s": 1, "obj": "min", "gap": true, "q": 0.3, "ce": 0.4285714285714286, "nash": 0.3333333333333333, "pure": 0.3333333333333333, "best": 0.3333333333333333, "ub": 0.3343333333333333, "nodes": 1, "d": [1.0, 0.0, 1.0], "t": 0.08}
+{"cls": "integer", "s": 2, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 2, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 3, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 3, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 4, "obj": "sum", "gap": true, "q": 0.1, "ce": 1.9999999999999998, "nash": 1.6666666666666665, "pure": 1.9, "best": 1.9, "ub": 1.9009999999999998, "nodes": 14, "d": [1.0, 0.0, 1.0], "t": 0.4}
+{"cls": "integer", "s": 4, "obj": "sum", "gap": true, "q": 0.3, "ce": 1.9999999999999998, "nash": 1.6666666666666665, "pure": 1.7, "best": 1.7, "ub": 1.7009999999999998, "nodes": 20, "d": [1.0, 0.0, 1.0], "t": 0.53}
+{"cls": "integer", "s": 4, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5185185185185186, "nash": 0.3333333333333333, "pure": 0.4912280701754386, "best": 0.4912280701754386, "ub": 0.4922280701754386, "nodes": 12, "d": [0.0, 0.0, 1.0], "t": 0.38}
+{"cls": "integer", "s": 4, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5185185185185186, "nash": 0.3333333333333333, "pure": 0.419753086419753, "best": 0.419753086419753, "ub": 0.420753086419753, "nodes": 28, "d": [0.0, 0.0, 1.0], "t": 0.84}
+{"cls": "integer", "s": 5, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 5, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 6, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 6, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 7, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 7, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7777777777777778, "nash": 0.5, "pure": 0.6166666666666667, "best": 0.6166666666666667, "ub": 0.6176666666666667, "nodes": 21, "d": [0.0, 0.0, 1.0], "t": 0.63}
+{"cls": "integer", "s": 7, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7777777777777778, "nash": 0.5, "pure": 0.5166666666666666, "best": 0.5166666666666666, "ub": 0.5176666666666666, "nodes": 20, "d": [0.0, 0.0, 1.0], "t": 0.54}
+{"cls": "integer", "s": 8, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 8, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6666666666666666, "nash": 0.3333333333333333, "pure": 0.46666666666666673, "best": 0.46666666666666673, "ub": 0.46766666666666673, "nodes": 24, "d": [1.0, 0.0, 1.0], "t": 0.65}
+{"cls": "integer", "s": 8, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6666666666666666, "nash": 0.3333333333333333, "pure": 0.39999999999999997, "best": 0.39999999999999997, "ub": 0.40099999999999997, "nodes": 22, "d": [1.0, 0.0, 1.0], "t": 0.61}
+{"cls": "integer", "s": 9, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 9, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 10, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 10, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7272727272727272, "nash": 0.6666666666666666, "pure": 0.7250000000000001, "best": 0.7250000000000001, "ub": 0.7260000000000001, "nodes": 10, "d": [0.0, 1.0, 1.0], "t": 0.31}
+{"cls": "integer", "s": 10, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7272727272727272, "nash": 0.6666666666666666, "pure": 0.6749999999999999, "best": 0.6749999999999999, "ub": 0.6759999999999999, "nodes": 14, "d": [0.0, 1.0, 1.0], "t": 0.4}
+{"cls": "integer", "s": 11, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 11, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 12, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 12, "obj": "min", "gap": true, "q": 0.1, "ce": 0.2, "nash": 0.0, "pure": 0.19999999999999996, "best": 0.19999999999999996, "ub": 0.20000000000000007, "nodes": 0, "d": [0.0, 0.0, 0.0], "t": 0.05}
+{"cls": "integer", "s": 12, "obj": "min", "gap": true, "q": 0.3, "ce": 0.2, "nash": 0.0, "pure": 0.175, "best": 0.175, "ub": 0.176, "nodes": 17, "d": [0.0, 0.0, 0.0], "t": 0.48}
+{"cls": "integer", "s": 13, "obj": "sum", "gap": true, "q": 0.1, "ce": 1.6481481481481484, "nash": 1.5, "pure": 1.601170568561873, "best": 1.601170568561873, "ub": 1.6021705685618728, "nodes": 74, "d": [1.0, 1.0, 0.0], "t": 2.44}
+{"cls": "integer", "s": 13, "obj": "sum", "gap": true, "q": 0.3, "ce": 1.6481481481481484, "nash": 1.5, "pure": 1.539377289377289, "best": 1.5402406635704404, "ub": 1.541125833485743, "nodes": 120, "d": [1.0, 0.0, 0.9477979848910523], "t": 4.1}
+{"cls": "integer", "s": 13, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5391304347826086, "nash": 0.0, "pure": 0.5086372360844529, "best": 0.5086372360844529, "ub": 0.5096372360844529, "nodes": 45, "d": [1.0, 1.0, 0.0], "t": 1.83}
+{"cls": "integer", "s": 13, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5391304347826086, "nash": 0.0, "pure": 0.40649350649350646, "best": 0.40649350649350646, "ub": 0.40749350649350646, "nodes": 918, "d": [1.0, 1.0, 0.0], "t": 35.7}
+{"cls": "integer", "s": 14, "obj": "sum", "gap": true, "q": 0.1, "ce": 1.9999999999999998, "nash": 1.6666666666666665, "pure": 1.9422430355427474, "best": 1.9422430355427474, "ub": 1.9432430355427472, "nodes": 41, "d": [0.0, 1.0, 0.0], "t": 1.3}
+{"cls": "integer", "s": 14, "obj": "sum", "gap": true, "q": 0.3, "ce": 1.9999999999999998, "nash": 1.6666666666666665, "pure": 1.8888888888888893, "best": 1.8888888888888893, "ub": 1.8898888888888892, "nodes": 9, "d": [1.0, 0.0, 0.0], "t": 0.32}
+{"cls": "integer", "s": 14, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5925925925925926, "nash": 0.3333333333333333, "pure": 0.5893027698185291, "best": 0.5902034794318343, "ub": 0.5911742664921068, "nodes": 48, "d": [0.31821428571428545, 1.0, 0.0], "t": 1.75}
+{"cls": "integer", "s": 14, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5925925925925926, "nash": 0.3333333333333333, "pure": 0.5603939865215138, "best": 0.5614615083598289, "ub": 0.5624575501196616, "nodes": 221, "d": [1.0, 1.0, 0.2508058026319663], "t": 7.83}
+{"cls": "integer", "s": 15, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 15, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 16, "obj": "sum", "gap": false, "pure_nash": false}
+{"cls": "integer", "s": 16, "obj": "min", "gap": false, "pure_nash": false}
+{"cls": "integer", "s": 17, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 17, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 18, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 18, "obj": "min", "gap": true, "q": 0.1, "ce": 0.75, "nash": 0.6666666666666666, "pure": 0.7272727272727273, "best": 0.7272727272727273, "ub": 0.7282727272727273, "nodes": 11, "d": [0.0, 1.0, 0.0], "t": 0.42}
+{"cls": "integer", "s": 18, "obj": "min", "gap": true, "q": 0.3, "ce": 0.75, "nash": 0.6666666666666666, "pure": 0.676056338028169, "best": 0.676056338028169, "ub": 0.677056338028169, "nodes": 23, "d": [0.0, 1.0, 0.0], "t": 0.76}
+{"cls": "integer", "s": 19, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 19, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 20, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 20, "obj": "min", "gap": true, "q": 0.1, "ce": 0.75, "nash": 0.5, "pure": 0.6875, "best": 0.6875, "ub": 0.6885, "nodes": 13, "d": [1.0, 0.0, 0.0], "t": 0.43}
+{"cls": "integer", "s": 20, "obj": "min", "gap": true, "q": 0.3, "ce": 0.75, "nash": 0.5, "pure": 0.575, "best": 0.6000000000000001, "ub": 0.6000000000000001, "nodes": 268, "d": [0.6717904116705601, 0.0, 0.0], "t": 7.57}
+{"cls": "integer", "s": 21, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 21, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 22, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 22, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 23, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 23, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 24, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 24, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6, "nash": 0.3333333333333333, "pure": 0.574468085106383, "best": 0.574468085106383, "ub": 0.575468085106383, "nodes": 24, "d": [0.0, 0.0, 1.0], "t": 0.71}
+{"cls": "integer", "s": 24, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6, "nash": 0.3333333333333333, "pure": 0.5121951219512194, "best": 0.5121951219512194, "ub": 0.5131951219512194, "nodes": 24, "d": [0.0, 0.0, 1.0], "t": 0.7}
+{"cls": "integer", "s": 25, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 25, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 26, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 26, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 27, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 27, "obj": "min", "gap": true, "q": 0.1, "ce": 0.3333333333333333, "nash": 0.0, "pure": 0.25, "best": 0.25, "ub": 0.251, "nodes": 20, "d": [0.0, 1.0, 0.0], "t": 0.54}
+{"cls": "integer", "s": 27, "obj": "min", "gap": true, "q": 0.3, "ce": 0.3333333333333333, "nash": 0.0, "pure": 0.19999999999999998, "best": 0.19999999999999998, "ub": 0.20099999999999998, "nodes": 22, "d": [0.0, 1.0, 0.0], "t": 0.6}
+{"cls": "integer", "s": 28, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 28, "obj": "min", "gap": true, "q": 0.1, "ce": 0.3571428571428571, "nash": 0.0, "pure": 0.30000000000000004, "best": 0.30000000000000004, "ub": 0.30100000000000005, "nodes": 1, "d": [0.0, 1.0, 1.0], "t": 0.08}
+{"cls": "integer", "s": 28, "obj": "min", "gap": true, "q": 0.3, "ce": 0.3571428571428571, "nash": 0.0, "pure": 0.3, "best": 0.3, "ub": 0.301, "nodes": 1, "d": [1.0, 1.0, 1.0], "t": 0.08}
+{"cls": "integer", "s": 29, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 29, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 30, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 30, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 31, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 31, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5555555555555556, "nash": 0.3333333333333333, "pure": 0.5155017921146953, "best": 0.5201828594137669, "ub": 0.5211783629160083, "nodes": 349, "d": [1.0, 1.0, 0.4836160323422086], "t": 13.45}
+{"cls": "integer", "s": 31, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5555555555555556, "nash": 0.3333333333333333, "pure": 0.4329004329004329, "best": 0.44425041294304524, "ub": 0.4452388748682731, "nodes": 520, "d": [1.0, 1.0, 0.3723816219386048], "t": 21.07}
+{"cls": "integer", "s": 32, "obj": "sum", "gap": true, "q": 0.1, "ce": 1.6666666666666667, "nash": 1.3333333333333333, "pure": 1.4745370370370372, "best": 1.4745370370370372, "ub": 1.475537037037037, "nodes": 2732, "d": [0.0, 1.0, 0.0], "t": 94.19}
+{"cls": "integer", "s": 32, "obj": "sum", "gap": true, "q": 0.3, "ce": 1.6666666666666667, "nash": 1.3333333333333333, "pure": 1.3333333333333333, "best": 1.3333333333333333, "ub": 1.3343333333333331, "nodes": 27, "d": [1.0, 0.0, 1.0], "t": 0.84}
+{"cls": "integer", "s": 32, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5, "nash": 0.0, "pure": 0.4544198895027625, "best": 0.4544198895027625, "ub": 0.4554198895027625, "nodes": 140, "d": [1.0, 1.0, 1.0], "t": 5.05}
+{"cls": "integer", "s": 32, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5, "nash": 0.0, "pure": 0.3361702127659574, "best": 0.36784993908828806, "ub": 0.36884990916565247, "nodes": 2318, "d": [0.6474118540215572, 1.0, 0.13294395224028513], "t": 67.94}
+{"cls": "integer", "s": 33, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 33, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 34, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 34, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6166666666666668, "nash": 0.3333333333333333, "pure": 0.6101449275362321, "best": 0.6101449275362321, "ub": 0.6111449275362321, "nodes": 14, "d": [1.0, 1.0, 1.0], "t": 0.46}
+{"cls": "integer", "s": 34, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6166666666666668, "nash": 0.3333333333333333, "pure": 0.5739219712525666, "best": 0.5844330702724114, "ub": 0.5854282670967814, "nodes": 265, "d": [0.7287627124466096, 1.0, 1.0], "t": 8.8}
+{"cls": "integer", "s": 35, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 35, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 36, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 36, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7500000000000001, "nash": 0.6666666666666666, "pure": 0.6666666666666666, "best": 0.6666666666666666, "ub": 0.6676666666666666, "nodes": 4, "d": [1.0, 0.0, 0.0], "t": 0.14}
+{"cls": "integer", "s": 36, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7500000000000001, "nash": 0.6666666666666666, "pure": 0.6666666666666666, "best": 0.6666666666666666, "ub": 0.6676666666666666, "nodes": 2, "d": [1.0, 0.0, 0.0], "t": 0.1}
+{"cls": "integer", "s": 37, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 37, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 38, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 38, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 39, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 39, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6, "nash": 0.3333333333333333, "pure": 0.6, "best": 0.6, "ub": 0.6000000000000002, "nodes": 0, "d": [1.0, 1.0, 0.0], "t": 0.04}
+{"cls": "integer", "s": 39, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6, "nash": 0.3333333333333333, "pure": 0.6, "best": 0.6, "ub": 0.6, "nodes": 0, "d": [1.0, 1.0, 0.0], "t": 0.05}
+{"cls": "integer", "s": 40, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 40, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5625, "nash": 0.3333333333333333, "pure": 0.512367738770934, "best": 0.512367738770934, "ub": 0.513367738770934, "nodes": 238, "d": [1.0, 1.0, 1.0], "t": 7.71}
+{"cls": "integer", "s": 40, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5625, "nash": 0.3333333333333333, "pure": 0.4066666666666666, "best": 0.4311756047376882, "ub": 0.4321443840313559, "nodes": 275, "d": [0.0, 1.0, 0.2966256980403724], "t": 8.46}
+{"cls": "integer", "s": 41, "obj": "sum", "gap": true, "q": 0.1, "ce": 1.9999999999999996, "nash": 1.5, "pure": 1.9333333333333333, "best": 1.9333333333333333, "ub": 1.9343333333333332, "nodes": 19, "d": [0.0, 1.0, 1.0], "t": 0.46}
+{"cls": "integer", "s": 41, "obj": "sum", "gap": true, "q": 0.3, "ce": 1.9999999999999996, "nash": 1.5, "pure": 1.7999999999999994, "best": 1.7999999999999994, "ub": 1.8009999999999993, "nodes": 18, "d": [0.0, 1.0, 1.0], "t": 0.47}
+{"cls": "integer", "s": 41, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5, "nash": 0.0, "pure": 0.5, "best": 0.5, "ub": 0.5000000000000001, "nodes": 0, "d": [0.0, 0.0, 1.0], "t": 0.06}
+{"cls": "integer", "s": 41, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5, "nash": 0.0, "pure": 0.5, "best": 0.5, "ub": 0.5, "nodes": 0, "d": [0.0, 0.0, 1.0], "t": 0.05}
+{"cls": "integer", "s": 42, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 42, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 43, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 43, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 44, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 44, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 45, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 45, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 46, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 46, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 47, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 47, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 48, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 48, "obj": "min", "gap": true, "q": 0.1, "ce": 0.75, "nash": 0.6666666666666666, "pure": 0.7176554681915653, "best": 0.7176554681915653, "ub": 0.7186554681915653, "nodes": 12, "d": [1.0, 0.0, 0.0], "t": 0.4}
+{"cls": "integer", "s": 48, "obj": "min", "gap": true, "q": 0.3, "ce": 0.75, "nash": 0.6666666666666666, "pure": 0.6666666666666666, "best": 0.6666666666666666, "ub": 0.6676666666666666, "nodes": 3, "d": [1.0, 0.0, 0.0], "t": 0.14}
+{"cls": "integer", "s": 49, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 49, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 50, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 50, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 51, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 51, "obj": "min", "gap": true, "q": 0.1, "ce": 0.4545454545454546, "nash": 0.3333333333333333, "pure": 0.4545454545454546, "best": 0.4545454545454546, "ub": 0.4545454545454546, "nodes": 0, "d": [0.0, 0.0, 0.0], "t": 0.05}
+{"cls": "integer", "s": 51, "obj": "min", "gap": true, "q": 0.3, "ce": 0.4545454545454546, "nash": 0.3333333333333333, "pure": 0.3333333333333333, "best": 0.3333333333333333, "ub": 0.3343333333333333, "nodes": 8, "d": [0.0, 0.0, 1.0], "t": 0.27}
+{"cls": "integer", "s": 52, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 52, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 53, "obj": "sum", "gap": true, "q": 0.1, "ce": 2.0, "nash": 1.3333333333333333, "pure": 1.8852754820936641, "best": 1.8852754820936641, "ub": 1.886275482093664, "nodes": 498, "d": [0.0, 0.0, 1.0], "t": 14.52}
+{"cls": "integer", "s": 53, "obj": "sum", "gap": true, "q": 0.3, "ce": 2.0, "nash": 1.3333333333333333, "pure": 1.6083333333333332, "best": 1.615254365808501, "ub": 1.617931226298333, "nodes": 3000, "d": [0.14178954485250636, 0.0, 0.4471471714406756], "t": 94.4}
+{"cls": "integer", "s": 53, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5555555555555556, "nash": 0.0, "pure": 0.5153333333333334, "best": 0.5157793178125849, "ub": 0.5167787413177748, "nodes": 1217, "d": [1.0, 0.0, 0.23674109816052608], "t": 45.66}
+{"cls": "integer", "s": 53, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5555555555555556, "nash": 0.0, "pure": 0.4562222222222222, "best": 0.4574524379200985, "ub": 0.45845215760126445, "nodes": 1844, "d": [0.9665650465728075, 0.0, 0.09542520264467196], "t": 68.62}
+{"cls": "integer", "s": 54, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 54, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 55, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 55, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 56, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 56, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7272727272727273, "nash": 0.5, "pure": 0.6630434782608696, "best": 0.6630434782608696, "ub": 0.6640434782608696, "nodes": 3, "d": [1.0, 0.0, 0.0], "t": 0.14}
+{"cls": "integer", "s": 56, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7272727272727273, "nash": 0.5, "pure": 0.6535087719298245, "best": 0.6535087719298245, "ub": 0.6545087719298245, "nodes": 6, "d": [1.0, 0.0, 0.0], "t": 0.2}
+{"cls": "integer", "s": 57, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 57, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 58, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 58, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7468354430379747, "nash": 0.3333333333333333, "pure": 0.7024917798993782, "best": 0.7024917798993782, "ub": 0.7034917798993782, "nodes": 53, "d": [1.0, 0.0, 0.0], "t": 1.93}
+{"cls": "integer", "s": 58, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7468354430379747, "nash": 0.3333333333333333, "pure": 0.5955108721066168, "best": 0.5955108721066168, "ub": 0.5965108721066168, "nodes": 43, "d": [1.0, 0.0, 0.0], "t": 1.47}
+{"cls": "integer", "s": 59, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 59, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 60, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 60, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 61, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 61, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6, "nash": 0.3333333333333333, "pure": 0.3333333333333333, "best": 0.3333333333333333, "ub": 0.3343333333333333, "nodes": 5, "d": [0.0, 0.0, 0.0], "t": 0.18}
+{"cls": "integer", "s": 61, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6, "nash": 0.3333333333333333, "pure": 0.3333333333333333, "best": 0.3333333333333333, "ub": 0.3343333333333333, "nodes": 3, "d": [0.0, 0.0, 0.0], "t": 0.14}
+{"cls": "integer", "s": 62, "obj": "sum", "gap": true, "q": 0.1, "ce": 2.0, "nash": 1.6666666666666665, "pure": 2.0, "best": 2.0, "ub": 2.0000000000000004, "nodes": 0, "d": [0.0, 0.0, 0.0], "t": 0.06}
+{"cls": "integer", "s": 62, "obj": "sum", "gap": true, "q": 0.3, "ce": 2.0, "nash": 1.6666666666666665, "pure": 2.0, "best": 2.0, "ub": 2.0, "nodes": 0, "d": [0.0, 0.0, 0.0], "t": 0.06}
+{"cls": "integer", "s": 62, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5384615384615384, "nash": 0.3333333333333333, "pure": 0.5111111111111112, "best": 0.5111111111111112, "ub": 0.5121111111111112, "nodes": 129, "d": [0.0, 0.0, 0.0], "t": 4.7}
+{"cls": "integer", "s": 62, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5384615384615384, "nash": 0.3333333333333333, "pure": 0.3333333333333333, "best": 0.3333333333333333, "ub": 0.3343333333333333, "nodes": 5, "d": [0.0, 0.0, 0.0], "t": 0.23}
+{"cls": "integer", "s": 63, "obj": "sum", "gap": true, "q": 0.1, "ce": 2.2, "nash": 1.5, "pure": 2.1162790697674416, "best": 2.1162790697674416, "ub": 2.1172790697674415, "nodes": 63, "d": [0.0, 0.0, 0.0], "t": 2.1}
+{"cls": "integer", "s": 63, "obj": "sum", "gap": true, "q": 0.3, "ce": 2.2, "nash": 1.5, "pure": 1.925925925925925, "best": 1.925925925925925, "ub": 1.9269259259259248, "nodes": 1277, "d": [0.0, 1.0, 0.0], "t": 45.1}
+{"cls": "integer", "s": 63, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6799999999999999, "nash": 0.0, "pure": 0.6346491228070176, "best": 0.6346491228070176, "ub": 0.6356491228070176, "nodes": 2624, "d": [0.0, 0.0, 1.0], "t": 114.08}
+{"cls": "integer", "s": 63, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6799999999999999, "nash": 0.0, "pure": 0.5512820512820509, "best": 0.5512820512820519, "ub": 0.5790075198868556, "nodes": 3000, "d": [0.0, 0.13375294317224862, 0.0], "t": 132.95}
+{"cls": "integer", "s": 64, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 64, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 65, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 65, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5555555555555556, "nash": 0.3333333333333333, "pure": 0.5142857142857143, "best": 0.5142857142857143, "ub": 0.5152857142857143, "nodes": 20, "d": [1.0, 0.0, 0.0], "t": 0.47}
+{"cls": "integer", "s": 65, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5555555555555556, "nash": 0.3333333333333333, "pure": 0.4261328235627301, "best": 0.4261328235627301, "ub": 0.4271328235627301, "nodes": 93, "d": [1.0, 1.0, 0.0], "t": 2.09}
+{"cls": "integer", "s": 66, "obj": "sum", "gap": false, "pure_nash": false}
+{"cls": "integer", "s": 66, "obj": "min", "gap": false, "pure_nash": false}
+{"cls": "integer", "s": 67, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 67, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 68, "obj": "sum", "gap": false, "pure_nash": false}
+{"cls": "integer", "s": 68, "obj": "min", "gap": false, "pure_nash": false}
+{"cls": "integer", "s": 69, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 69, "obj": "min", "gap": true, "q": 0.1, "ce": 0.75, "nash": 0.6666666666666666, "pure": 0.7000000000000001, "best": 0.7000000000000001, "ub": 0.7010000000000001, "nodes": 37, "d": [0.0, 1.0, 0.0], "t": 1.03}
+{"cls": "integer", "s": 69, "obj": "min", "gap": true, "q": 0.3, "ce": 0.75, "nash": 0.6666666666666666, "pure": 0.6666666666666666, "best": 0.6666666666666666, "ub": 0.6676666666666666, "nodes": 4, "d": [0.0, 1.0, 1.0], "t": 0.16}
+{"cls": "integer", "s": 70, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 70, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7777777777777778, "nash": 0.6666666666666666, "pure": 0.7330447330447329, "best": 0.7330447330447329, "ub": 0.7340447330447329, "nodes": 15, "d": [1.0, 0.0, 0.0], "t": 0.37}
+{"cls": "integer", "s": 70, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7777777777777778, "nash": 0.6666666666666666, "pure": 0.6666666666666666, "best": 0.6666666666666666, "ub": 0.6676666666666666, "nodes": 7, "d": [1.0, 0.0, 0.0], "t": 0.2}
+{"cls": "integer", "s": 71, "obj": "sum", "gap": false, "pure_nash": false}
+{"cls": "integer", "s": 71, "obj": "min", "gap": false, "pure_nash": false}
+{"cls": "integer", "s": 72, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 72, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7777777777777778, "nash": 0.6666666666666666, "pure": 0.711111111111111, "best": 0.711111111111111, "ub": 0.712111111111111, "nodes": 20, "d": [0.0, 1.0, 0.0], "t": 0.44}
+{"cls": "integer", "s": 72, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7777777777777778, "nash": 0.6666666666666666, "pure": 0.6666666666666666, "best": 0.6666666666666666, "ub": 0.6676666666666666, "nodes": 5, "d": [0.0, 1.0, 1.0], "t": 0.13}
+{"cls": "integer", "s": 73, "obj": "sum", "gap": true, "q": 0.1, "ce": 1.8333333333333335, "nash": 1.6666666666666665, "pure": 1.8209876543209877, "best": 1.8209876543209877, "ub": 1.8219876543209876, "nodes": 13, "d": [0.0, 1.0, 1.0], "t": 0.33}
+{"cls": "integer", "s": 73, "obj": "sum", "gap": true, "q": 0.3, "ce": 1.8333333333333335, "nash": 1.6666666666666665, "pure": 1.7857142857142851, "best": 1.7857142857142851, "ub": 1.786714285714285, "nodes": 39, "d": [0.0, 1.0, 1.0], "t": 0.98}
+{"cls": "integer", "s": 73, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5000000000000002, "nash": 0.0, "pure": 0.5000000000000001, "best": 0.5000000000000001, "ub": 0.5000000000000001, "nodes": 0, "d": [0.0, 0.0, 1.0], "t": 0.05}
+{"cls": "integer", "s": 73, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5000000000000002, "nash": 0.0, "pure": 0.5000000000000001, "best": 0.5000000000000001, "ub": 0.5000000000000001, "nodes": 0, "d": [1.0, 0.0, 1.0], "t": 0.05}
+{"cls": "integer", "s": 74, "obj": "sum", "gap": true, "q": 0.1, "ce": 1.8518518518518514, "nash": 1.6666666666666665, "pure": 1.8156378600823044, "best": 1.8156378600823044, "ub": 1.8166378600823043, "nodes": 40, "d": [1.0, 1.0, 1.0], "t": 1.27}
+{"cls": "integer", "s": 74, "obj": "sum", "gap": true, "q": 0.3, "ce": 1.8518518518518514, "nash": 1.6666666666666665, "pure": 1.75026455026455, "best": 1.7533684770995834, "ub": 1.7540955803680676, "nodes": 107, "d": [0.779213694091759, 1.0, 1.0], "t": 2.91}
+{"cls": "integer", "s": 74, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5806451612903225, "nash": 0.3333333333333333, "pure": 0.5806451612903225, "best": 0.5806451612903225, "ub": 0.5806451612903231, "nodes": 0, "d": [0.0, 1.0, 1.0], "t": 0.05}
+{"cls": "integer", "s": 74, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5806451612903225, "nash": 0.3333333333333333, "pure": 0.5656565656565655, "best": 0.5676017440367218, "ub": 0.568535884328192, "nodes": 34, "d": [0.8164055640256682, 1.0, 1.0], "t": 1.04}
+{"cls": "integer", "s": 75, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 75, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6000000000000001, "nash": 0.0, "pure": 0.6000000000000001, "best": 0.6000000000000001, "ub": 0.6000000000000001, "nodes": 0, "d": [1.0, 0.0, 1.0], "t": 0.04}
+{"cls": "integer", "s": 75, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6000000000000001, "nash": 0.0, "pure": 0.6, "best": 0.6, "ub": 0.6, "nodes": 0, "d": [0.0, 1.0, 1.0], "t": 0.04}
+{"cls": "integer", "s": 76, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 76, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 77, "obj": "sum", "gap": true, "q": 0.1, "ce": 2.166666666666667, "nash": 1.3333333333333333, "pure": 2.166666666666667, "best": 2.166666666666667, "ub": 2.166666666666667, "nodes": 0, "d": [1.0, 0.0, 0.0], "t": 0.04}
+{"cls": "integer", "s": 77, "obj": "sum", "gap": true, "q": 0.3, "ce": 2.166666666666667, "nash": 1.3333333333333333, "pure": 2.166666666666666, "best": 2.166666666666666, "ub": 2.166666666666666, "nodes": 0, "d": [1.0, 0.0, 0.0], "t": 0.04}
+{"cls": "integer", "s": 77, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5, "nash": 0.0, "pure": 0.5, "best": 0.5, "ub": 0.5, "nodes": 0, "d": [1.0, 0.0, 0.0], "t": 0.05}
+{"cls": "integer", "s": 77, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5, "nash": 0.0, "pure": 0.4999999999999999, "best": 0.4999999999999999, "ub": 0.4999999999999999, "nodes": 0, "d": [1.0, 0.0, 0.0], "t": 0.04}
+{"cls": "integer", "s": 78, "obj": "sum", "gap": true, "q": 0.1, "ce": 2.166666666666667, "nash": 1.6666666666666665, "pure": 1.9000000000000001, "best": 1.9000000000000001, "ub": 1.901, "nodes": 47, "d": [1.0, 0.0, 0.0], "t": 1.13}
+{"cls": "integer", "s": 78, "obj": "sum", "gap": true, "q": 0.3, "ce": 2.166666666666667, "nash": 1.6666666666666665, "pure": 1.6666666666666665, "best": 1.6666666666666665, "ub": 1.6676666666666664, "nodes": 5, "d": [1.0, 0.0, 1.0], "t": 0.17}
+{"cls": "integer", "s": 78, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5, "nash": 0.0, "pure": 0.39999999999999997, "best": 0.39999999999999997, "ub": 0.40099999999999997, "nodes": 477, "d": [1.0, 0.0, 0.0], "t": 12.84}
+{"cls": "integer", "s": 78, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5, "nash": 0.0, "pure": 0.22300123001230004, "best": 0.22300719455673745, "ub": 0.22406855305458495, "nodes": 3000, "d": [1.0, 1.0, 0.9792178921232944], "t": 74.28}
+{"cls": "integer", "s": 79, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 79, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 80, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 80, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7777777777777777, "nash": 0.6666666666666666, "pure": 0.7555555555555555, "best": 0.7555555555555555, "ub": 0.7565555555555555, "nodes": 11, "d": [0.0, 1.0, 1.0], "t": 0.24}
+{"cls": "integer", "s": 80, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7777777777777777, "nash": 0.6666666666666666, "pure": 0.711111111111111, "best": 0.711111111111111, "ub": 0.712111111111111, "nodes": 17, "d": [0.0, 1.0, 1.0], "t": 0.33}
+{"cls": "integer", "s": 81, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 81, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 82, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 82, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6, "nash": 0.3333333333333333, "pure": 0.5666666666666668, "best": 0.5666666666666668, "ub": 0.5676666666666668, "nodes": 116, "d": [0.0, 1.0, 0.0], "t": 1.96}
+{"cls": "integer", "s": 82, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6, "nash": 0.3333333333333333, "pure": 0.4555555555555555, "best": 0.45555555555555555, "ub": 0.45655555555555555, "nodes": 1373, "d": [0.0, 0.021972853099135558, 0.0], "t": 22.49}
+{"cls": "integer", "s": 83, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 83, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6666666666666666, "nash": 0.3333333333333333, "pure": 0.6500000000000001, "best": 0.6500000000000001, "ub": 0.6510000000000001, "nodes": 26, "d": [0.0, 0.0, 0.0], "t": 0.41}
+{"cls": "integer", "s": 83, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6666666666666666, "nash": 0.3333333333333333, "pure": 0.48571428571428565, "best": 0.6165817406827139, "ub": 0.6171786622604251, "nodes": 88, "d": [0.0, 0.8327928952536351, 0.0], "t": 1.31}
+{"cls": "integer", "s": 84, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 84, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 85, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 85, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 86, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 86, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 87, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 87, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 88, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 88, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7142857142857143, "nash": 0.3333333333333333, "pure": 0.6763803680981595, "best": 0.6763803680981595, "ub": 0.6773803680981595, "nodes": 355, "d": [1.0, 1.0, 1.0], "t": 7.09}
+{"cls": "integer", "s": 88, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7142857142857143, "nash": 0.3333333333333333, "pure": 0.6657389118333633, "best": 0.6657389118333633, "ub": 0.6667389118333633, "nodes": 69, "d": [0.0, 1.0, 1.0], "t": 1.24}
+{"cls": "integer", "s": 89, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 89, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6, "nash": 0.3333333333333333, "pure": 0.5866666666666667, "best": 0.5866666666666667, "ub": 0.5876666666666667, "nodes": 8, "d": [1.0, 0.0, 1.0], "t": 0.12}
+{"cls": "integer", "s": 89, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6, "nash": 0.3333333333333333, "pure": 0.5166666666666666, "best": 0.5166666666666666, "ub": 0.5176666666666666, "nodes": 15, "d": [1.0, 0.0, 1.0], "t": 0.22}
+{"cls": "integer", "s": 90, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 90, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6666666666666666, "nash": 0.3333333333333333, "pure": 0.6166666666666667, "best": 0.6166666666666667, "ub": 0.6176666666666667, "nodes": 12, "d": [0.0, 1.0, 0.0], "t": 0.17}
+{"cls": "integer", "s": 90, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6666666666666666, "nash": 0.3333333333333333, "pure": 0.5166666666666666, "best": 0.5166666666666666, "ub": 0.5176666666666666, "nodes": 15, "d": [0.0, 1.0, 0.0], "t": 0.19}
+{"cls": "integer", "s": 91, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 91, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7142857142857143, "nash": 0.6666666666666666, "pure": 0.7096774193548387, "best": 0.7096774193548387, "ub": 0.7106774193548387, "nodes": 3, "d": [1.0, 0.0, 1.0], "t": 0.07}
+{"cls": "integer", "s": 91, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7142857142857143, "nash": 0.6666666666666666, "pure": 0.6956521739130435, "best": 0.6956521739130435, "ub": 0.6966521739130435, "nodes": 9, "d": [1.0, 0.0, 1.0], "t": 0.16}
+{"cls": "integer", "s": 92, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 92, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 93, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 93, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6, "nash": 0.3333333333333333, "pure": 0.6000000000000001, "best": 0.6000000000000001, "ub": 0.6000000000000001, "nodes": 0, "d": [1.0, 1.0, 1.0], "t": 0.03}
+{"cls": "integer", "s": 93, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6, "nash": 0.3333333333333333, "pure": 0.6, "best": 0.6, "ub": 0.6, "nodes": 0, "d": [0.0, 1.0, 1.0], "t": 0.02}
+{"cls": "integer", "s": 94, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 94, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7142857142857143, "nash": 0.5, "pure": 0.6333333333333334, "best": 0.6333333333333334, "ub": 0.6343333333333334, "nodes": 13, "d": [0.0, 1.0, 1.0], "t": 0.18}
+{"cls": "integer", "s": 94, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7142857142857143, "nash": 0.5, "pure": 0.5666666666666667, "best": 0.5666666666666667, "ub": 0.5676666666666667, "nodes": 18, "d": [0.0, 1.0, 1.0], "t": 0.26}
+{"cls": "integer", "s": 95, "obj": "sum", "gap": false, "pure_nash": false}
+{"cls": "integer", "s": 95, "obj": "min", "gap": false, "pure_nash": false}
+{"cls": "integer", "s": 96, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 96, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 97, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 97, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 98, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 98, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "integer", "s": 99, "obj": "sum", "gap": true, "q": 0.1, "ce": 1.8888888888888888, "nash": 1.6666666666666665, "pure": 1.8888888888888893, "best": 1.8888888888888893, "ub": 1.8888888888888895, "nodes": 0, "d": [1.0, 0.0, 1.0], "t": 0.02}
+{"cls": "integer", "s": 99, "obj": "sum", "gap": true, "q": 0.3, "ce": 1.8888888888888888, "nash": 1.6666666666666665, "pure": 1.8888888888888893, "best": 1.8888888888888893, "ub": 1.8888888888888893, "nodes": 0, "d": [1.0, 1.0, 1.0], "t": 0.03}
+{"cls": "integer", "s": 99, "obj": "min", "gap": true, "q": 0.1, "ce": 0.4, "nash": 0.0, "pure": 0.4, "best": 0.4, "ub": 0.4, "nodes": 0, "d": [1.0, 1.0, 0.0], "t": 0.03}
+{"cls": "integer", "s": 99, "obj": "min", "gap": true, "q": 0.3, "ce": 0.4, "nash": 0.0, "pure": 0.39999999999999997, "best": 0.39999999999999997, "ub": 0.39999999999999997, "nodes": 0, "d": [1.0, 0.0, 1.0], "t": 0.03}

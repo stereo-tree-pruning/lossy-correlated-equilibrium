@@ -1,0 +1,10 @@
+"""Table of the shared channel from results/channel.jsonl -> tables/channel.tex, results/numbers_channel.json"""
+import os, json, numpy as np
+B = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); D = [json.loads(l) for l in open(os.path.join(B, 'results', 'channel.jsonl'))]; LS = sorted({o['L'] for o in D}); Q = sorted({o['q'] for o in D}); assert len(D) == len(LS) * len(Q) == 54
+rule = lambda o: 'w' if o['wait'] is not None else 'g' if o['go'] is not None else None; A = [o for o in D if rule(o)]; val = lambda o: o['wait'] if o['wait'] is not None else o['go']
+assert all(o['value'] >= val(o) - 1e-7 for o in A) and all(abs(o['nash']) < 1e-9 and abs(o['ce'] - .5) < 1e-9 for o in D); one = [o for o in D if o['L'] == 1]; assert all(abs(o['value'] - (1 - o['q']) ** 2 / 2) < 1e-5 and abs(o['d'][0][0] - .5) < 1e-6 for o in one)
+N = dict(settings=len(D), rule_holds=len(A), best=sum(o['value'] <= val(o) + 1e-6 for o in A), certified=sum(o['ub'] <= val(o) + 1e-3 + 1e-9 for o in A), better=[(o['L'], o['q'], round(o['value'] - val(o), 4)) for o in A if o['value'] > val(o) + 1e-6], largest_gap=max(o['ub'] - o['value'] for o in D), open=[(o['L'], o['q'], round(o['ub'] - o['value'], 4)) for o in D if o['ub'] - o['value'] > 1e-3 + 1e-9])
+json.dump(N, open(os.path.join(B, 'results', 'numbers_channel.json'), 'w'), indent=1); print(N); G = {(o['L'], o['q']): o for o in D}
+def cell(o): u = round(200 * o['ub']); v = round(200 * o['value']); k = rule(o) if rule(o) and o['value'] <= val(o) + 1e-6 else 'r'; return f"{v}" + (f'--{u}' if u > v else '') + r'\,' + {'w': 'w', 'g': 's', 'r': 'm'}[k]
+R = [f"{str(L).lstrip('0') if L < 1 else L:} & " + ' & '.join(cell(G[L, q]) for q in Q) + r'\\' for L in LS]
+open(os.path.join(B, 'tables', 'channel.tex'), 'w', newline='\n').write('\\begin{tabular}{lrrrrrr}\n\\toprule\n& \\multicolumn{6}{c}{loss probability $q$}\\\\\\cmidrule(lr){2-7}\n$L$ & ' + ' & '.join(str(q).lstrip('0') for q in Q) + '\\\\\\midrule\n' + '\n'.join(R) + '\n\\bottomrule\n\\end{tabular}\n')

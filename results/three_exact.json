@@ -1,0 +1,65 @@
+{
+ "games": 400,
+ "nash_not_found": 0,
+ "nash_widest": 0.0010000000000000009,
+ "kept": {
+  "sum": 71,
+  "min": 167
+ },
+ "sum 0.1": {
+  "n": 71,
+  "certified": 71,
+  "widest": 0.0009999999999998899,
+  "pure_opt": 71,
+  "pure_kept": 0.6908934303888562,
+  "best_kept": 0.6909961931269629,
+  "upper_kept": 0.7002848216507433,
+  "largest_loss": 0.005781254028955685,
+  "nodes": 21.0,
+  "nodes_max": 2732,
+  "time_median": 0.5900000000000001,
+  "time_max": 94.19
+ },
+ "sum 0.3": {
+  "n": 71,
+  "certified": 69,
+  "widest": 0.003980705961852404,
+  "pure_opt": 50,
+  "pure_kept": 0.31989612099603654,
+  "best_kept": 0.3424134945576391,
+  "upper_kept": 0.352470215036623,
+  "largest_loss": 0.18306661748436492,
+  "nodes": 38.0,
+  "nodes_max": 3000,
+  "time_median": 0.725,
+  "time_max": 94.4
+ },
+ "min 0.1": {
+  "n": 167,
+  "certified": 167,
+  "widest": 0.0010000000000000009,
+  "pure_opt": 161,
+  "pure_kept": 0.7063605783337162,
+  "best_kept": 0.7088803072196175,
+  "upper_kept": 0.718835976937454,
+  "largest_loss": 0.2646585487411702,
+  "nodes": 19.0,
+  "nodes_max": 2624,
+  "time_median": 0.63,
+  "time_max": 114.08
+ },
+ "min 0.3": {
+  "n": 167,
+  "certified": 163,
+  "widest": 0.027725468604803738,
+  "pure_opt": 126,
+  "pure_kept": 0.3541006609878835,
+  "best_kept": 0.3851440681386163,
+  "upper_kept": 0.3974166753426904,
+  "largest_loss": 0.7757898361880721,
+  "nodes": 27.0,
+  "nodes_max": 3000,
+  "time_median": 0.76,
+  "time_max": 132.95
+ }
+}

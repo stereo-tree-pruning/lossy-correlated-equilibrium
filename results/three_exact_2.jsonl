@@ -1,0 +1,245 @@
+{"cls": "covariant", "s": 0, "obj": "sum", "gap": true, "q": 0.1, "ce": 2.4928184891126626, "nash": 2.4616230590080077, "pure": 2.4616230590080077, "best": 2.4616230590080077, "ub": 2.4626230590080076, "nodes": 3, "d": [0.0, 1.0, 1.0], "t": 0.15}
+{"cls": "covariant", "s": 0, "obj": "sum", "gap": true, "q": 0.3, "ce": 2.4928184891126626, "nash": 2.4616230590080077, "pure": 2.4616230590080077, "best": 2.4616230590080077, "ub": 2.4626230590080076, "nodes": 2, "d": [0.0, 1.0, 1.0], "t": 0.1}
+{"cls": "covariant", "s": 0, "obj": "min", "gap": true, "q": 0.1, "ce": 0.8196495369779632, "nash": 0.7753839895110548, "pure": 0.7917741855059365, "best": 0.7917741855059365, "ub": 0.7927741855059365, "nodes": 20, "d": [0.0, 1.0, 1.0], "t": 0.78}
+{"cls": "covariant", "s": 0, "obj": "min", "gap": true, "q": 0.3, "ce": 0.8196495369779632, "nash": 0.7753839895110548, "pure": 0.7753839895110548, "best": 0.7753839895110548, "ub": 0.7763839895110548, "nodes": 2, "d": [0.0, 1.0, 1.0], "t": 0.12}
+{"cls": "covariant", "s": 1, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 1, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7781508021046606, "nash": 0.724119023081759, "pure": 0.7590793219230882, "best": 0.7590793219230882, "ub": 0.7600793219230882, "nodes": 10, "d": [1.0, 0.0, 0.0], "t": 0.32}
+{"cls": "covariant", "s": 1, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7781508021046606, "nash": 0.724119023081759, "pure": 0.7241190230817589, "best": 0.7241190230817589, "ub": 0.7251190230817589, "nodes": 18, "d": [0.0, 0.0, 0.0], "t": 0.68}
+{"cls": "covariant", "s": 2, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 2, "obj": "min", "gap": true, "q": 0.1, "ce": 0.718444822428437, "nash": 0.6591529936434557, "pure": 0.6955055937707919, "best": 0.6955055937707919, "ub": 0.6965055937707919, "nodes": 24, "d": [0.0, 1.0, 1.0], "t": 0.89}
+{"cls": "covariant", "s": 2, "obj": "min", "gap": true, "q": 0.3, "ce": 0.718444822428437, "nash": 0.6591529936434557, "pure": 0.6591529936434557, "best": 0.6591529936434557, "ub": 0.6601529936434557, "nodes": 12, "d": [0.0, 1.0, 1.0], "t": 0.92}
+{"cls": "covariant", "s": 3, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 3, "obj": "min", "gap": true, "q": 0.1, "ce": 0.4244256702888138, "nash": 0.37898722003415936, "pure": 0.3963600684110501, "best": 0.3963600684110501, "ub": 0.3973600684110501, "nodes": 102, "d": [1.0, 0.0, 0.0], "t": 4.05}
+{"cls": "covariant", "s": 3, "obj": "min", "gap": true, "q": 0.3, "ce": 0.4244256702888138, "nash": 0.37898722003415936, "pure": 0.3789872200341593, "best": 0.3789872200341593, "ub": 0.3799872200341593, "nodes": 22, "d": [1.0, 0.0, 1.0], "t": 0.79}
+{"cls": "covariant", "s": 4, "obj": "sum", "gap": false, "pure_nash": false}
+{"cls": "covariant", "s": 4, "obj": "min", "gap": false, "pure_nash": false}
+{"cls": "covariant", "s": 5, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 5, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 6, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 6, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 7, "obj": "sum", "gap": false, "pure_nash": false}
+{"cls": "covariant", "s": 7, "obj": "min", "gap": false, "pure_nash": false}
+{"cls": "covariant", "s": 8, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 8, "obj": "min", "gap": true, "q": 0.1, "ce": 0.8543192202353111, "nash": 0.824224227745778, "pure": 0.8283618723200805, "best": 0.8283618723200805, "ub": 0.8293618723200805, "nodes": 13, "d": [1.0, 1.0, 0.0], "t": 0.61}
+{"cls": "covariant", "s": 8, "obj": "min", "gap": true, "q": 0.3, "ce": 0.8543192202353111, "nash": 0.824224227745778, "pure": 0.8242242277457779, "best": 0.8242242277457779, "ub": 0.8252242277457779, "nodes": 2, "d": [1.0, 1.0, 0.0], "t": 0.12}
+{"cls": "covariant", "s": 9, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 9, "obj": "min", "gap": true, "q": 0.1, "ce": 0.708008805568844, "nash": 0.46145238870432287, "pure": 0.7041560713207249, "best": 0.7041560713207249, "ub": 0.7051560713207249, "nodes": 9, "d": [0.0, 1.0, 1.0], "t": 0.37}
+{"cls": "covariant", "s": 9, "obj": "min", "gap": true, "q": 0.3, "ce": 0.708008805568844, "nash": 0.46145238870432287, "pure": 0.6979919534451948, "best": 0.6979919534451948, "ub": 0.6989919534451948, "nodes": 12, "d": [1.0, 1.0, 1.0], "t": 0.46}
+{"cls": "covariant", "s": 10, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 10, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5851791000373207, "nash": 0.2648141792283367, "pure": 0.5615802652010107, "best": 0.5615802652010107, "ub": 0.5625802652010107, "nodes": 135, "d": [0.0, 0.0, 0.0], "t": 5.15}
+{"cls": "covariant", "s": 10, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5851791000373207, "nash": 0.2648141792283367, "pure": 0.5031456808996496, "best": 0.51221536898878, "ub": 0.5132148211145581, "nodes": 1397, "d": [0.12632492270917378, 0.32940666914079053, 0.0], "t": 52.81}
+{"cls": "covariant", "s": 11, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 11, "obj": "min", "gap": true, "q": 0.1, "ce": 0.8124191918948865, "nash": 0.7436417040173099, "pure": 0.7815236580269997, "best": 0.7815236580269997, "ub": 0.7825236580269997, "nodes": 14, "d": [0.0, 0.0, 1.0], "t": 0.54}
+{"cls": "covariant", "s": 11, "obj": "min", "gap": true, "q": 0.3, "ce": 0.8124191918948865, "nash": 0.7436417040173099, "pure": 0.7436417040173098, "best": 0.7436417040173098, "ub": 0.7446417040173098, "nodes": 3, "d": [0.0, 0.0, 1.0], "t": 0.15}
+{"cls": "covariant", "s": 12, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 12, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6968670919394001, "nash": 0.5790995964859923, "pure": 0.6782859446158065, "best": 0.6782859446158065, "ub": 0.6792859446158065, "nodes": 16, "d": [0.0, 1.0, 1.0], "t": 0.91}
+{"cls": "covariant", "s": 12, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6968670919394001, "nash": 0.5790995964859923, "pure": 0.6268540899593642, "best": 0.6268540899593642, "ub": 0.6278540899593642, "nodes": 71, "d": [0.0, 0.0, 1.0], "t": 2.66}
+{"cls": "covariant", "s": 13, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 13, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 14, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 14, "obj": "min", "gap": true, "q": 0.1, "ce": 0.8428903014166331, "nash": 0.7836144363521057, "pure": 0.8023743710171362, "best": 0.8023743710171362, "ub": 0.8033743710171362, "nodes": 34, "d": [1.0, 1.0, 0.0], "t": 1.27}
+{"cls": "covariant", "s": 14, "obj": "min", "gap": true, "q": 0.3, "ce": 0.8428903014166331, "nash": 0.7836144363521057, "pure": 0.7836144363521055, "best": 0.7836144363521055, "ub": 0.7846144363521055, "nodes": 3, "d": [1.0, 1.0, 0.0], "t": 0.19}
+{"cls": "covariant", "s": 15, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 15, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 16, "obj": "sum", "gap": true, "q": 0.1, "ce": 2.4975970899276376, "nash": 2.203781954703712, "pure": 2.4799386542235196, "best": 2.4799386542235196, "ub": 2.4809386542235194, "nodes": 10, "d": [1.0, 0.0, 1.0], "t": 0.37}
+{"cls": "covariant", "s": 16, "obj": "sum", "gap": true, "q": 0.3, "ce": 2.4975970899276376, "nash": 2.203781954703712, "pure": 2.203781954703712, "best": 2.2542268485268737, "ub": 2.2550816401466816, "nodes": 70, "d": [0.8565656202348731, 0.0, 1.0], "t": 2.44}
+{"cls": "covariant", "s": 16, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7872975508443675, "nash": 0.5013659880731948, "pure": 0.747430407737878, "best": 0.747430407737878, "ub": 0.7484304077378781, "nodes": 36, "d": [0.0, 0.0, 1.0], "t": 1.38}
+{"cls": "covariant", "s": 16, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7872975508443675, "nash": 0.5013659880731948, "pure": 0.6241233886002717, "best": 0.705938447705465, "ub": 0.706847804860727, "nodes": 34, "d": [0.8521570594092803, 0.0, 1.0], "t": 1.2}
+{"cls": "covariant", "s": 17, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 17, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 18, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 18, "obj": "min", "gap": true, "q": 0.1, "ce": 0.8389349255332574, "nash": 0.8185552026571383, "pure": 0.8185552026571383, "best": 0.8185552026571383, "ub": 0.8195552026571383, "nodes": 2, "d": [0.0, 0.0, 0.0], "t": 0.12}
+{"cls": "covariant", "s": 18, "obj": "min", "gap": true, "q": 0.3, "ce": 0.8389349255332574, "nash": 0.8185552026571383, "pure": 0.8185552026571382, "best": 0.8185552026571382, "ub": 0.8195552026571382, "nodes": 1, "d": [0.0, 0.0, 0.0], "t": 0.08}
+{"cls": "covariant", "s": 19, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 19, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 20, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 20, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 21, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 21, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 22, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 22, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 23, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 23, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 24, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 24, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 25, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 25, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 26, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 26, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7271263189349044, "nash": 0.6242379916272831, "pure": 0.7121976358578046, "best": 0.7121976358578046, "ub": 0.7131976358578046, "nodes": 10, "d": [0.0, 0.0, 1.0], "t": 0.34}
+{"cls": "covariant", "s": 26, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7271263189349044, "nash": 0.6242379916272831, "pure": 0.6593527538445356, "best": 0.6593527538445356, "ub": 0.6603527538445356, "nodes": 27, "d": [0.0, 0.0, 1.0], "t": 0.83}
+{"cls": "covariant", "s": 27, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 27, "obj": "min", "gap": true, "q": 0.1, "ce": 0.8528729148194627, "nash": 0.7321693793231341, "pure": 0.8127800597255197, "best": 0.8127800597255197, "ub": 0.8137800597255197, "nodes": 17, "d": [0.0, 0.0, 1.0], "t": 0.61}
+{"cls": "covariant", "s": 27, "obj": "min", "gap": true, "q": 0.3, "ce": 0.8528729148194627, "nash": 0.7321693793231341, "pure": 0.732169379323134, "best": 0.734963870838373, "ub": 0.7355613515227812, "nodes": 103, "d": [0.0, 1.0, 0.24976168858419867], "t": 3.57}
+{"cls": "covariant", "s": 28, "obj": "sum", "gap": false, "pure_nash": false}
+{"cls": "covariant", "s": 28, "obj": "min", "gap": false, "pure_nash": false}
+{"cls": "covariant", "s": 29, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 29, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 30, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 30, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 31, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 31, "obj": "min", "gap": true, "q": 0.1, "ce": 0.838923441756198, "nash": 0.8107049400158841, "pure": 0.8107049400158841, "best": 0.8107049400158841, "ub": 0.8117049400158841, "nodes": 6, "d": [0.0, 1.0, 0.0], "t": 0.25}
+{"cls": "covariant", "s": 31, "obj": "min", "gap": true, "q": 0.3, "ce": 0.838923441756198, "nash": 0.8107049400158841, "pure": 0.8107049400158841, "best": 0.8107049400158841, "ub": 0.8117049400158841, "nodes": 1, "d": [0.0, 1.0, 0.0], "t": 0.08}
+{"cls": "covariant", "s": 32, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 32, "obj": "min", "gap": true, "q": 0.1, "ce": 0.8292678698453195, "nash": 0.6964871106673814, "pure": 0.7791242201245782, "best": 0.7791242201245782, "ub": 0.7801242201245782, "nodes": 63, "d": [0.0, 0.0, 0.0], "t": 1.8}
+{"cls": "covariant", "s": 32, "obj": "min", "gap": true, "q": 0.3, "ce": 0.8292678698453195, "nash": 0.6964871106673814, "pure": 0.7149908765483771, "best": 0.7149908765483772, "ub": 0.7159908765483772, "nodes": 86, "d": [0.8262157385629866, 0.0, 0.0], "t": 2.34}
+{"cls": "covariant", "s": 33, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 33, "obj": "min", "gap": true, "q": 0.1, "ce": 0.8503934245004041, "nash": 0.8052674969517876, "pure": 0.8052674969517878, "best": 0.8052674969517878, "ub": 0.8062674969517878, "nodes": 84, "d": [0.0, 0.0, 0.0], "t": 2.93}
+{"cls": "covariant", "s": 33, "obj": "min", "gap": true, "q": 0.3, "ce": 0.8503934245004041, "nash": 0.8052674969517876, "pure": 0.8052674969517873, "best": 0.8052674969517873, "ub": 0.8062674969517873, "nodes": 1, "d": [0.0, 0.0, 0.0], "t": 0.08}
+{"cls": "covariant", "s": 34, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 34, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 35, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 35, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 36, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 36, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 37, "obj": "sum", "gap": false, "pure_nash": false}
+{"cls": "covariant", "s": 37, "obj": "min", "gap": false, "pure_nash": false}
+{"cls": "covariant", "s": 38, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 38, "obj": "min", "gap": true, "q": 0.1, "ce": 0.8012587520043832, "nash": 0.6634497326587715, "pure": 0.6634497326587715, "best": 0.6634497326587715, "ub": 0.6644497326587715, "nodes": 8, "d": [1.0, 0.0, 0.0], "t": 0.25}
+{"cls": "covariant", "s": 38, "obj": "min", "gap": true, "q": 0.3, "ce": 0.8012587520043832, "nash": 0.6634497326587715, "pure": 0.6634497326587714, "best": 0.6634497326587714, "ub": 0.6644497326587714, "nodes": 2, "d": [1.0, 0.0, 0.0], "t": 0.12}
+{"cls": "covariant", "s": 39, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 39, "obj": "min", "gap": true, "q": 0.1, "ce": 0.9040539826523603, "nash": 0.8464720167615384, "pure": 0.8485413210344799, "best": 0.8485413210344799, "ub": 0.8495413210344799, "nodes": 41, "d": [1.0, 0.0, 0.0], "t": 1.41}
+{"cls": "covariant", "s": 39, "obj": "min", "gap": true, "q": 0.3, "ce": 0.9040539826523603, "nash": 0.8464720167615384, "pure": 0.8464720167615384, "best": 0.8464720167615384, "ub": 0.8474720167615384, "nodes": 2, "d": [1.0, 0.0, 0.0], "t": 0.12}
+{"cls": "covariant", "s": 40, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 40, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 41, "obj": "sum", "gap": true, "q": 0.1, "ce": 1.8780873447825046, "nash": 1.828281472356004, "pure": 1.841183922460106, "best": 1.841183922460106, "ub": 1.842183922460106, "nodes": 16, "d": [0.0, 1.0, 1.0], "t": 0.52}
+{"cls": "covariant", "s": 41, "obj": "sum", "gap": true, "q": 0.3, "ce": 1.8780873447825046, "nash": 1.828281472356004, "pure": 1.8282814723560037, "best": 1.8282814723560037, "ub": 1.8292814723560036, "nodes": 2, "d": [0.0, 1.0, 1.0], "t": 0.09}
+{"cls": "covariant", "s": 41, "obj": "min", "gap": true, "q": 0.1, "ce": 0.5076692835829942, "nash": 0.4464545039006941, "pure": 0.4464545039006941, "best": 0.4464545039006941, "ub": 0.4474545039006941, "nodes": 4, "d": [1.0, 0.0, 1.0], "t": 0.17}
+{"cls": "covariant", "s": 41, "obj": "min", "gap": true, "q": 0.3, "ce": 0.5076692835829942, "nash": 0.4464545039006941, "pure": 0.4464545039006941, "best": 0.4464545039006941, "ub": 0.4474545039006941, "nodes": 1, "d": [1.0, 0.0, 1.0], "t": 0.08}
+{"cls": "covariant", "s": 42, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 42, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 43, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 43, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 44, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 44, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 45, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 45, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 46, "obj": "sum", "gap": true, "q": 0.1, "ce": 2.4164910040246057, "nash": 2.097950015558239, "pure": 2.380782766864109, "best": 2.380782766864109, "ub": 2.381782766864109, "nodes": 31, "d": [0.0, 0.0, 1.0], "t": 1.01}
+{"cls": "covariant", "s": 46, "obj": "sum", "gap": true, "q": 0.3, "ce": 2.4164910040246057, "nash": 2.097950015558239, "pure": 2.3738555240458847, "best": 2.3738555240458847, "ub": 2.3748555240458846, "nodes": 5, "d": [0.0, 0.0, 1.0], "t": 0.19}
+{"cls": "covariant", "s": 46, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7787995530713034, "nash": 0.3817950903559348, "pure": 0.7632716081345123, "best": 0.7632716081345123, "ub": 0.7642716081345123, "nodes": 105, "d": [0.0, 0.0, 0.0], "t": 3.63}
+{"cls": "covariant", "s": 46, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7787995530713034, "nash": 0.3817950903559348, "pure": 0.7561706947739284, "best": 0.7561706947739284, "ub": 0.7571706947739284, "nodes": 15, "d": [0.0, 0.0, 1.0], "t": 0.52}
+{"cls": "covariant", "s": 47, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 47, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7921508441838397, "nash": 0.6582746502468262, "pure": 0.7702642045892365, "best": 0.7702642045892365, "ub": 0.7712642045892365, "nodes": 98, "d": [1.0, 0.0, 1.0], "t": 3.28}
+{"cls": "covariant", "s": 47, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7921508441838397, "nash": 0.6582746502468262, "pure": 0.6914107150971629, "best": 0.6914107150971631, "ub": 0.6924107150971631, "nodes": 475, "d": [1.0, 0.5155802131406775, 1.0], "t": 16.23}
+{"cls": "covariant", "s": 48, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 48, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 49, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 49, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 50, "obj": "sum", "gap": true, "q": 0.1, "ce": 1.935365315295539, "nash": 1.553850322311844, "pure": 1.8620164504549344, "best": 1.8620164504549344, "ub": 1.8630164504549342, "nodes": 26, "d": [0.0, 0.0, 1.0], "t": 0.85}
+{"cls": "covariant", "s": 50, "obj": "sum", "gap": true, "q": 0.3, "ce": 1.935365315295539, "nash": 1.553850322311844, "pure": 1.6110258118389869, "best": 1.6770469433703925, "ub": 1.678045109986277, "nodes": 366, "d": [0.0, 0.15478994028772983, 1.0], "t": 13.5}
+{"cls": "covariant", "s": 50, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6077842750126764, "nash": 0.24318609948099987, "pure": 0.5728625133433577, "best": 0.5728625133433577, "ub": 0.5738625133433577, "nodes": 25, "d": [1.0, 0.0, 0.0], "t": 1.18}
+{"cls": "covariant", "s": 50, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6077842750126764, "nash": 0.24318609948099987, "pure": 0.4415098308522961, "best": 0.4415098308522961, "ub": 0.4425098308522961, "nodes": 137, "d": [1.0, 0.0, 0.0], "t": 5.38}
+{"cls": "covariant", "s": 51, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 51, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6100907605604542, "nash": 0.5068378057651967, "pure": 0.5502808331743603, "best": 0.5776076103437108, "ub": 0.5784704680737318, "nodes": 68, "d": [0.4980887850018966, 1.0, 1.0], "t": 2.64}
+{"cls": "covariant", "s": 51, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6100907605604542, "nash": 0.5068378057651967, "pure": 0.5068378057651967, "best": 0.5068378057651967, "ub": 0.5078378057651967, "nodes": 4, "d": [1.0, 1.0, 1.0], "t": 0.17}
+{"cls": "covariant", "s": 52, "obj": "sum", "gap": true, "q": 0.1, "ce": 2.433530553752053, "nash": 1.4869126918269635, "pure": 2.400975925189914, "best": 2.400975925189914, "ub": 2.4019759251899138, "nodes": 4, "d": [0.0, 1.0, 1.0], "t": 0.17}
+{"cls": "covariant", "s": 52, "obj": "sum", "gap": true, "q": 0.3, "ce": 2.433530553752053, "nash": 1.4869126918269635, "pure": 2.191582580114219, "best": 2.2214324804772048, "ub": 2.2214324804772048, "nodes": 94, "d": [0.0, 1.0, 0.47863168723714666], "t": 3.36}
+{"cls": "covariant", "s": 52, "obj": "min", "gap": true, "q": 0.1, "ce": 0.8019655303966015, "nash": 0.3756721637650186, "pure": 0.793400377526994, "best": 0.793400377526994, "ub": 0.794400377526994, "nodes": 5, "d": [0.0, 1.0, 1.0], "t": 0.29}
+{"cls": "covariant", "s": 52, "obj": "min", "gap": true, "q": 0.3, "ce": 0.8019655303966015, "nash": 0.3756721637650186, "pure": 0.625860993149392, "best": 0.7044977918241836, "ub": 0.7054473998441917, "nodes": 100, "d": [0.0, 1.0, 0.766248233081906], "t": 3.82}
+{"cls": "covariant", "s": 53, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 53, "obj": "min", "gap": true, "q": 0.1, "ce": 0.8085579794725795, "nash": 0.7623518322310943, "pure": 0.8072923711523645, "best": 0.8072923711523645, "ub": 0.8082923711523645, "nodes": 2, "d": [1.0, 1.0, 0.0], "t": 0.11}
+{"cls": "covariant", "s": 53, "obj": "min", "gap": true, "q": 0.3, "ce": 0.8085579794725795, "nash": 0.7623518322310943, "pure": 0.7734234952112355, "best": 0.7924055207010321, "ub": 0.7924055207010321, "nodes": 23, "d": [1.0, 1.0, 0.535655187403298], "t": 0.65}
+{"cls": "covariant", "s": 54, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 54, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 55, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 55, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 56, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 56, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 57, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 57, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 58, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 58, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 59, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 59, "obj": "min", "gap": true, "q": 0.1, "ce": 0.9008203426603886, "nash": 0.8365782982416134, "pure": 0.8667885341322576, "best": 0.8667885341322576, "ub": 0.8677885341322576, "nodes": 55, "d": [0.0, 1.0, 1.0], "t": 1.84}
+{"cls": "covariant", "s": 59, "obj": "min", "gap": true, "q": 0.3, "ce": 0.9008203426603886, "nash": 0.8365782982416134, "pure": 0.8365782982416134, "best": 0.8365782982416134, "ub": 0.8375782982416135, "nodes": 6, "d": [0.0, 1.0, 1.0], "t": 0.24}
+{"cls": "covariant", "s": 60, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 60, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7989147389323212, "nash": 0.7439924007339686, "pure": 0.7826373474346133, "best": 0.7826373474346133, "ub": 0.7836373474346133, "nodes": 9, "d": [1.0, 1.0, 0.0], "t": 0.34}
+{"cls": "covariant", "s": 60, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7989147389323212, "nash": 0.7439924007339686, "pure": 0.7500825644391975, "best": 0.7500825644391975, "ub": 0.7510825644391975, "nodes": 14, "d": [1.0, 1.0, 0.0], "t": 0.48}
+{"cls": "covariant", "s": 61, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 61, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 62, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 62, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 63, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 63, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 64, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 64, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 65, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 65, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 66, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 66, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 67, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 67, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 68, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 68, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 69, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 69, "obj": "min", "gap": true, "q": 0.1, "ce": 0.7088370991846024, "nash": 0.6442966352051467, "pure": 0.6442966352051468, "best": 0.6442966352051468, "ub": 0.6452966352051468, "nodes": 6, "d": [0.0, 0.0, 1.0], "t": 0.25}
+{"cls": "covariant", "s": 69, "obj": "min", "gap": true, "q": 0.3, "ce": 0.7088370991846024, "nash": 0.6442966352051467, "pure": 0.6442966352051467, "best": 0.6442966352051467, "ub": 0.6452966352051467, "nodes": 2, "d": [0.0, 0.0, 1.0], "t": 0.11}
+{"cls": "covariant", "s": 70, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 70, "obj": "min", "gap": true, "q": 0.1, "ce": 0.8401499135479114, "nash": 0.7789750399736557, "pure": 0.8085405635065485, "best": 0.8085405635065485, "ub": 0.8095405635065485, "nodes": 15, "d": [1.0, 0.0, 0.0], "t": 0.56}
+{"cls": "covariant", "s": 70, "obj": "min", "gap": true, "q": 0.3, "ce": 0.8401499135479114, "nash": 0.7789750399736557, "pure": 0.7789750399736557, "best": 0.7789750399736557, "ub": 0.7799750399736557, "nodes": 5, "d": [1.0, 0.0, 0.0], "t": 0.2}
+{"cls": "covariant", "s": 71, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 71, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 72, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 72, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 73, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 73, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 74, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 74, "obj": "min", "gap": true, "q": 0.1, "ce": 0.8399469640628578, "nash": 0.7747558486943756, "pure": 0.8289173877897056, "best": 0.8289173877897056, "ub": 0.8299173877897056, "nodes": 13, "d": [0.0, 1.0, 1.0], "t": 0.45}
+{"cls": "covariant", "s": 74, "obj": "min", "gap": true, "q": 0.3, "ce": 0.8399469640628578, "nash": 0.7747558486943756, "pure": 0.7801729556016912, "best": 0.7801729556016914, "ub": 0.7811729556016914, "nodes": 109, "d": [0.0, 0.263704780797675, 1.0], "t": 3.95}
+{"cls": "covariant", "s": 75, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 75, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 76, "obj": "sum", "gap": false, "pure_nash": false}
+{"cls": "covariant", "s": 76, "obj": "min", "gap": false, "pure_nash": false}
+{"cls": "covariant", "s": 77, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 77, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 78, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 78, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 79, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 79, "obj": "min", "gap": true, "q": 0.1, "ce": 0.8084790058696725, "nash": 0.5821731666302907, "pure": 0.7723857148659792, "best": 0.7723857148659792, "ub": 0.7733857148659792, "nodes": 38, "d": [1.0, 1.0, 1.0], "t": 1.37}
+{"cls": "covariant", "s": 79, "obj": "min", "gap": true, "q": 0.3, "ce": 0.8084790058696725, "nash": 0.5821731666302907, "pure": 0.6981440067297794, "best": 0.7059921679792868, "ub": 0.7069852141572941, "nodes": 1667, "d": [0.8992815528693222, 0.7920475584840141, 1.0], "t": 67.06}
+{"cls": "covariant", "s": 80, "obj": "sum", "gap": true, "q": 0.1, "ce": 2.122875095426912, "nash": 2.0444373457922222, "pure": 2.0444373457922222, "best": 2.0444373457922222, "ub": 2.045437345792222, "nodes": 12, "d": [0.0, 0.0, 0.0], "t": 0.48}
+{"cls": "covariant", "s": 80, "obj": "sum", "gap": true, "q": 0.3, "ce": 2.122875095426912, "nash": 2.0444373457922222, "pure": 2.0444373457922222, "best": 2.0444373457922222, "ub": 2.045437345792222, "nodes": 1, "d": [0.0, 0.0, 0.0], "t": 0.09}
+{"cls": "covariant", "s": 80, "obj": "min", "gap": true, "q": 0.1, "ce": 0.6626806867169028, "nash": 0.622330589202497, "pure": 0.637688850992975, "best": 0.637688850992975, "ub": 0.638688850992975, "nodes": 16, "d": [0.0, 0.0, 0.0], "t": 0.65}
+{"cls": "covariant", "s": 80, "obj": "min", "gap": true, "q": 0.3, "ce": 0.6626806867169028, "nash": 0.622330589202497, "pure": 0.630405230043028, "best": 0.630405230043028, "ub": 0.631405230043028, "nodes": 12, "d": [0.0, 0.0, 0.0], "t": 0.45}
+{"cls": "covariant", "s": 81, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 81, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 82, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 82, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 83, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 83, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 84, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 84, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 85, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 85, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 86, "obj": "sum", "gap": true, "q": 0.1, "ce": 2.5311488070811716, "nash": 1.8204772091913852, "pure": 2.5125212347012105, "best": 2.5125212347012105, "ub": 2.5135212347012104, "nodes": 150, "d": [0.0, 1.0, 1.0], "t": 5.59}
+{"cls": "covariant", "s": 86, "obj": "sum", "gap": true, "q": 0.3, "ce": 2.5311488070811716, "nash": 1.8204772091913852, "pure": 2.491610449400834, "best": 2.494644686273027, "ub": 2.495641368251123, "nodes": 907, "d": [0.4149786381371665, 1.0, 0.02438720359951234], "t": 30.79}
+{"cls": "covariant", "s": 86, "obj": "min", "gap": true, "q": 0.1, "ce": 0.766496375612544, "nash": 0.39802795841191185, "pure": 0.7638481192673959, "best": 0.7638481192673959, "ub": 0.7648481192673959, "nodes": 41, "d": [0.0, 1.0, 0.0], "t": 1.28}
+{"cls": "covariant", "s": 86, "obj": "min", "gap": true, "q": 0.3, "ce": 0.766496375612544, "nash": 0.39802795841191185, "pure": 0.7593027790376299, "best": 0.7593027790376299, "ub": 0.7603027790376299, "nodes": 49, "d": [0.0, 1.0, 0.0], "t": 1.45}
+{"cls": "covariant", "s": 87, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 87, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 88, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 88, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 89, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 89, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 90, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 90, "obj": "min", "gap": true, "q": 0.1, "ce": 0.84527766871425, "nash": 0.7914917300406149, "pure": 0.8202321173858826, "best": 0.8202321173858826, "ub": 0.8212321173858826, "nodes": 14, "d": [1.0, 0.0, 1.0], "t": 0.42}
+{"cls": "covariant", "s": 90, "obj": "min", "gap": true, "q": 0.3, "ce": 0.84527766871425, "nash": 0.7914917300406149, "pure": 0.7914917300406147, "best": 0.7914917300406147, "ub": 0.7924917300406147, "nodes": 6, "d": [1.0, 0.0, 1.0], "t": 0.21}
+{"cls": "covariant", "s": 91, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 91, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 92, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 92, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 93, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 93, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 94, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 94, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 95, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 95, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 96, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 96, "obj": "min", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 97, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 97, "obj": "min", "gap": true, "q": 0.1, "ce": 0.8894550044794325, "nash": 0.8406931440013105, "pure": 0.8446171110364535, "best": 0.8446171110364535, "ub": 0.8456171110364535, "nodes": 31, "d": [1.0, 1.0, 1.0], "t": 0.9}
+{"cls": "covariant", "s": 97, "obj": "min", "gap": true, "q": 0.3, "ce": 0.8894550044794325, "nash": 0.8406931440013105, "pure": 0.8406931440013102, "best": 0.8406931440013102, "ub": 0.8416931440013102, "nodes": 2, "d": [1.0, 1.0, 1.0], "t": 0.1}
+{"cls": "covariant", "s": 98, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 98, "obj": "min", "gap": true, "q": 0.1, "ce": 0.800117737297537, "nash": 0.5827316262815738, "pure": 0.7405366000729069, "best": 0.746636418867936, "ub": 0.747636418867936, "nodes": 146, "d": [1.0, 0.0, 0.2335689488159874], "t": 4.19}
+{"cls": "covariant", "s": 98, "obj": "min", "gap": true, "q": 0.3, "ce": 0.800117737297537, "nash": 0.5827316262815738, "pure": 0.6299945287209903, "best": 0.674309858026525, "ub": 0.6752914334935163, "nodes": 40, "d": [1.0, 0.0, 0.7467914106250818], "t": 1.17}
+{"cls": "covariant", "s": 99, "obj": "sum", "gap": false, "pure_nash": true}
+{"cls": "covariant", "s": 99, "obj": "min", "gap": false, "pure_nash": true}

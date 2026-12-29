@@ -1,0 +1,1 @@
+{"tot": {"classes": 146, "games": 1076, "gain": 48, "gain_c": 7, "jump": 8, "jump_c": 1, "noties": 224, "noties_gain": 8, "noties_jump": 0, "open": 0}, "jump": [{"U": [[[1, 1], [0, 2]], [[2, 0], [0, 0]]], "size": 8, "lost": 1.0, "ce": 2.0, "ub": 1.5, "ne": 1.5}]}
